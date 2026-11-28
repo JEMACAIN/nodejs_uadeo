@@ -1,0 +1,6 @@
+# No incluir la variable de ambiente
+.env
+# No incluir dependencias
+node_modules/
+# No incluir llave de acceso
+llave.pem
